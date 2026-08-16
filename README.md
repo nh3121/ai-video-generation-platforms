@@ -57,6 +57,18 @@
 
 ---
 
+## **[videos.social](<https://videos.social/?utm_source=nh3121-ai-video-generation-platforms&utm_medium=directory&utm_campaign=listing-wave-d>)**
+博客 / PDF / 提示词转可编辑无脸视频
+
+把长文拆成可编辑的脚本、分镜和配音，而不是一次锁定的重生成。适合内容营销和社交短视频。
+
+- **亮点**：1 次免费渲染即可验证成片；脚本和镜头可改后再导出。
+- **适合**：需要把博客和文档转成短视频的创作者和营销团队。
+- **成本心智**：积分包从 $10 起；1 积分 = 1 次渲染。
+- **推荐理由**：先导出再购买，信用规则清楚。
+
+---
+
 ## **[InVideo](<https://invideo.io/>)**
 模板驱动的营销短视频生产线
 
